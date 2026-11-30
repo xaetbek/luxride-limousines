@@ -1,0 +1,384 @@
+
+/* ====================================
+   LUXRIDE CONTACT - LIGHT THEME
+==================================== */
+
+.contact-section {
+  padding: 75px 24px 65px;
+  background: #ffffff;
+  color: #151b24;
+  font-family: system-ui, sans-serif;
+  scroll-margin-top: 100px;
+}
+
+.contact-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ====================================
+   HEADER
+==================================== */
+
+.contact-header {
+  max-width: 600px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.contact-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  margin-bottom: 17px;
+
+  color: #a78755;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.contact-gold-line {
+  width: 25px;
+  height: 1px;
+  background: #b99a69;
+}
+
+.contact-header h2 {
+  margin: 0;
+
+  color: #151b24;
+  font-size: clamp(28px, 3.4vw, 38px);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.contact-header h2 span {
+  color: #b99a69;
+}
+
+.contact-header p {
+  max-width: 490px;
+  margin: 16px auto 0;
+
+  color: #68717d;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* ====================================
+   CONTACT GRID
+==================================== */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+/* ====================================
+   CONTACT CARDS
+==================================== */
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  min-width: 0;
+  padding: 25px 18px;
+
+  background: #faf9f7;
+  border: 1px solid #eeeae4;
+  border-radius: 8px;
+
+  text-align: center;
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-3px);
+  border-color: #d6c2a1;
+  box-shadow: 0 10px 25px rgba(16, 21, 30, 0.05);
+}
+
+/* ====================================
+   ICON
+==================================== */
+
+.contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 43px;
+  height: 43px;
+  margin-bottom: 15px;
+
+  background: #f3ece0;
+  border-radius: 7px;
+
+  color: #a78755;
+}
+
+/* ====================================
+   CARD TEXT
+==================================== */
+
+.contact-label {
+  margin-bottom: 9px;
+
+  color: #a78755;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.contact-card-link,
+.contact-card-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  max-width: 100%;
+  margin: 0;
+
+  color: #151b24;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.5;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-card-link {
+  transition: color 0.25s ease;
+}
+
+.contact-card-link:hover {
+  color: #a78755;
+}
+
+.contact-card-link svg {
+  flex-shrink: 0;
+  color: #b99a69;
+}
+
+.contact-card p {
+  margin: 9px 0 0;
+
+  color: #68717d;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* ====================================
+   BOTTOM NOTE
+==================================== */
+
+.contact-bottom {
+  margin: 28px 0 0;
+
+  color: #8b919a;
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* ====================================
+   TABLET
+==================================== */
+
+@media (max-width: 991px) {
+  .contact-section {
+    padding: 65px 24px;
+  }
+
+  .contact-grid {
+    gap: 12px;
+  }
+
+  .contact-card {
+    padding: 23px 12px;
+  }
+
+  .contact-card-link,
+  .contact-card-title {
+    font-size: 13px;
+  }
+}
+
+/* ====================================
+   MOBILE
+==================================== */
+
+@media (max-width: 767px) {
+  .contact-section {
+    padding: 60px 20px 55px;
+  }
+
+  .contact-header {
+    margin-bottom: 30px;
+  }
+
+  .contact-header h2 {
+    font-size: 30px;
+  }
+
+  .contact-header p {
+    font-size: 12px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .contact-card {
+    padding: 22px 18px;
+  }
+
+  .contact-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 12px;
+  }
+
+  .contact-card-link,
+  .contact-card-title {
+    font-size: 14px;
+  }
+
+  .contact-bottom {
+    margin-top: 25px;
+  }
+}
+
+/* ====================================
+   ACCESSIBILITY
+==================================== */
+
+.contact-card-link:focus-visible {
+  outline: 2px solid #b99a69;
+  outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-card,
+  .contact-card-link {
+    transition: none;
+  }
+}
+
+/* ====================================
+   CONTACT - COMPACT SPACING FIX
+==================================== */
+
+.contact-section {
+  margin: 0;
+  padding: 50px 24px;
+  background: #ffffff;
+}
+
+/* Section heading */
+.contact-header {
+  margin-bottom: 28px;
+}
+
+.contact-eyebrow {
+  margin-bottom: 13px;
+}
+
+.contact-header h2 {
+  font-size: clamp(27px, 3.2vw, 36px);
+}
+
+.contact-header p {
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Contact cards */
+.contact-grid {
+  gap: 14px;
+}
+
+.contact-card {
+  padding: 20px 16px;
+}
+
+.contact-icon {
+  width: 39px;
+  height: 39px;
+  margin-bottom: 12px;
+}
+
+.contact-label {
+  margin-bottom: 7px;
+}
+
+.contact-card-link,
+.contact-card-title {
+  font-size: 14px;
+}
+
+.contact-card p {
+  margin-top: 7px;
+}
+
+/* Bottom note */
+.contact-bottom {
+  margin-top: 22px;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .contact-section {
+    padding: 45px 24px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .contact-section {
+    padding: 40px 20px;
+  }
+
+  .contact-header {
+    margin-bottom: 24px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .contact-card {
+    padding: 19px 16px;
+  }
+
+  .contact-bottom {
+    margin-top: 20px;
+  }
+}
+
+
+/* Match Services section styling */
+
+.contact-section {
+  background: #f8f7f4;
+}
+
+.contact-card {
+  background: #ffffff;
+  border: 1px solid #e8e5df;
+}

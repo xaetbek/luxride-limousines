@@ -1,0 +1,369 @@
+
+/* ====================================
+   LUXRIDE COMPACT ABOUT
+==================================== */
+
+.about-section {
+  background: #ffffff;
+  color: #151b24;
+  padding: 80px 24px 75px;
+  font-family: system-ui, sans-serif;
+  scroll-margin-top: 100px;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ====================================
+   INTRODUCTION
+==================================== */
+
+.about-intro {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+
+  margin-bottom: 20px;
+
+  color: #a78755;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.3px;
+}
+
+.about-gold-line {
+  width: 27px;
+  height: 1px;
+  background: #b99a69;
+}
+
+.about-title {
+  margin: 0;
+
+  color: #151b24;
+  font-size: clamp(31px, 3.8vw, 43px);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+}
+
+.about-title span {
+  color: #b99a69;
+}
+
+.about-description {
+  max-width: 670px;
+  margin: 20px auto 0;
+
+  color: #68717d;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* ====================================
+   COMPACT VALUES
+==================================== */
+
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+
+  margin-top: 45px;
+}
+
+.about-value {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+
+  padding: 23px 20px;
+
+  background: #faf9f7;
+  border: 1px solid #eeeae4;
+  border-radius: 8px;
+
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.about-value:hover {
+  transform: translateY(-3px);
+  border-color: #d6c2a1;
+}
+
+.about-value-icon {
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  background: #f3ece0;
+  border-radius: 7px;
+
+  color: #a78755;
+}
+
+.about-value-content h3 {
+  margin: 1px 0 6px;
+
+  color: #151b24;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.about-value-content p {
+  margin: 0;
+
+  color: #68717d;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ====================================
+   SERVICE AREA
+==================================== */
+
+.about-service-area {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 30px;
+
+  margin-top: 30px;
+  padding: 23px 27px;
+
+  background: #f8f7f4;
+  border: 1px solid #eeeae4;
+  border-radius: 8px;
+}
+
+.about-area-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.about-area-heading svg {
+  flex-shrink: 0;
+  color: #a78755;
+}
+
+.about-area-heading h3 {
+  margin: 0;
+
+  color: #151b24;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.about-service-area p {
+  margin: 0;
+
+  color: #68717d;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* ====================================
+   TABLET
+==================================== */
+
+@media (max-width: 991px) {
+  .about-section {
+    padding: 70px 24px;
+  }
+
+  .about-values {
+    gap: 12px;
+  }
+
+  .about-value {
+    padding: 20px 16px;
+    gap: 11px;
+  }
+
+  .about-value-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .about-service-area {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* ====================================
+   MOBILE
+==================================== */
+
+@media (max-width: 767px) {
+  .about-section {
+    padding: 65px 20px;
+  }
+
+  .about-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.8px;
+  }
+
+  .about-gold-line {
+    width: 20px;
+  }
+
+  .about-title {
+    font-size: clamp(30px, 7vw, 38px);
+    letter-spacing: -0.8px;
+  }
+
+  .about-description {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .about-values {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 35px;
+  }
+
+  .about-value {
+    padding: 18px 20px;
+  }
+
+  .about-service-area {
+    margin-top: 20px;
+    padding: 20px;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .about-area-heading {
+    justify-content: center;
+  }
+
+  .about-area-heading h3 {
+    font-size: 13px;
+  }
+
+  .about-service-area p {
+    font-size: 12px;
+  }
+}
+
+/* ====================================
+   ACCESSIBILITY
+==================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-value {
+    transition: none;
+  }
+}
+
+
+/* ====================================
+   ABOUT - COMPACT LAYOUT OVERRIDES
+==================================== */
+
+.about-section {
+  margin: 0;
+  padding: 55px 24px;
+}
+
+.about-eyebrow {
+  margin-bottom: 15px;
+}
+
+.about-description {
+  margin-top: 15px;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.about-values {
+  margin-top: 28px;
+  gap: 15px;
+}
+
+.about-value {
+  padding: 19px 17px;
+}
+
+.about-value-icon {
+  width: 38px;
+  height: 38px;
+}
+
+.about-value-content h3 {
+  font-size: 14px;
+}
+
+.about-value-content p {
+  font-size: 11px;
+}
+
+.about-service-area {
+  margin-top: 22px;
+  padding: 19px 22px;
+}
+
+/* TABLET */
+@media (max-width: 991px) {
+  .about-section {
+    padding: 50px 24px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .about-section {
+    padding: 45px 20px;
+  }
+
+  .about-values {
+    grid-template-columns: 1fr;
+    margin-top: 25px;
+    gap: 12px;
+  }
+
+  .about-value {
+    padding: 17px;
+  }
+
+  .about-service-area {
+    margin-top: 18px;
+    padding: 18px;
+  }
+}
+/* Match Services section styling */
+
+.about-section {
+  background: #f8f7f4;
+}
+
+.about-value {
+  background: #ffffff;
+  border: 1px solid #e8e5df;
+}
+
+.about-service-area {
+  background: #ffffff;
+  border: 1px solid #e8e5df;
+}

@@ -1,0 +1,418 @@
+
+/* ====================================
+   LUXRIDE PREMIUM FOOTER
+==================================== */
+
+.footer {
+  background: #10151e;
+  color: #ffffff;
+  font-family: system-ui, sans-serif;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 65px 24px 0;
+}
+
+/* ====================================
+   MAIN LAYOUT
+==================================== */
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.6fr 0.7fr 1fr;
+  gap: 65px;
+  padding-bottom: 55px;
+}
+
+/* ====================================
+   BRAND
+==================================== */
+
+.footer-brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.footer-monogram {
+  width: 49px;
+  height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #b99a69;
+  border-radius: 7px;
+  color: #d8bd8b;
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.footer-brand-name {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.footer-brand-name strong {
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 650;
+  letter-spacing: -0.7px;
+}
+
+.footer-brand-name > span {
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: #c4a879;
+}
+
+.footer-description {
+  max-width: 340px;
+  margin: 24px 0 20px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: #9ca3af;
+}
+
+.footer-availability {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  color: #c6cbd3;
+}
+
+.footer-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c7a574;
+  box-shadow: 0 0 0 4px rgba(199, 165, 116, 0.1);
+}
+
+/* ====================================
+   FOOTER COLUMNS
+==================================== */
+
+.footer-column h3 {
+  margin: 7px 0 25px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  color: #e2c594;
+}
+
+.footer-link-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.footer-link-list a,
+.footer-link-list button {
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: none;
+  color: #aeb5c0;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-decoration: none;
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+.footer-link-list a:hover,
+.footer-link-list button:hover {
+  color: #e2c594;
+}
+
+/* ====================================
+   CONTACT
+==================================== */
+
+.footer-contact-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-contact-link {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 24px;
+  color: #f3f4f6;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-contact-link:hover {
+  color: #e2c594;
+}
+
+.footer-contact-label {
+  display: block;
+  color: #818b9a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.footer-service-location p {
+  margin: 9px 0 0;
+  font-size: 13px;
+  line-height: 1.9;
+  color: #aeb5c0;
+}
+
+/* ====================================
+   BOOKING STRIP
+==================================== */
+
+.footer-booking-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 28px 34px;
+  border: 1px solid #303743;
+  border-radius: 10px;
+  background: linear-gradient(
+    110deg,
+    #1d2632,
+    #19212c
+  );
+}
+
+.footer-booking-eyebrow {
+  display: block;
+  margin-bottom: 9px;
+  color: #c6a97a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.footer-booking-strip h3 {
+  margin: 0;
+  font-size: clamp(18px, 2vw, 23px);
+  font-weight: 600;
+  letter-spacing: -0.4px;
+  color: #ffffff;
+}
+
+.footer-booking-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-shrink: 0;
+  padding: 14px 22px;
+  border-radius: 5px;
+  background: #d6b783;
+  color: #151b24;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.footer-booking-button:hover {
+  background: #e6c997;
+  transform: translateY(-2px);
+}
+
+.footer-booking-button span {
+  font-size: 18px;
+}
+
+/* ====================================
+   PAYMENT METHODS
+==================================== */
+
+.footer-payment-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 34px 0;
+  border-bottom: 1px solid #2a313d;
+}
+
+.footer-payment-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: #9ca3af;
+}
+
+.footer-payment-icons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.footer-payment-icons span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 66px;
+  padding: 8px 12px;
+  background: #202936;
+  border: 1px solid #343e4c;
+  border-radius: 5px;
+  color: #e4e8ee;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+/* ====================================
+   COPYRIGHT
+==================================== */
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 0 26px;
+}
+
+.footer-bottom p,
+.footer-bottom span {
+  margin: 0;
+  color: #778293;
+  font-size: 12px;
+}
+
+/* ====================================
+   TABLET
+==================================== */
+
+@media (max-width: 900px) {
+  .footer-main {
+    grid-template-columns: 1.3fr 1fr;
+    gap: 40px;
+  }
+
+  .footer-brand-column {
+    grid-column: 1 / -1;
+  }
+
+  .footer-description {
+    max-width: 500px;
+  }
+}
+
+/* ====================================
+   MOBILE
+==================================== */
+
+@media (max-width: 600px) {
+  .footer-inner {
+    padding: 45px 20px 0;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 18px;
+    padding-bottom: 35px;
+  }
+
+  .footer-brand-column {
+    grid-column: 1 / -1;
+  }
+
+  .footer-brand-name strong {
+    font-size: 21px;
+  }
+
+  .footer-description {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .footer-column h3 {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+
+  .footer-link-list {
+    gap: 13px;
+  }
+
+  .footer-link-list a,
+  .footer-link-list button {
+    font-size: 13px;
+  }
+
+  .footer-contact-link {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-booking-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 22px;
+  }
+
+  .footer-booking-strip h3 {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .footer-booking-button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .footer-payment-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 28px 0;
+  }
+
+  .footer-payment-icons {
+    gap: 7px;
+  }
+
+  .footer-payment-icons span {
+    min-width: 0;
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-booking-button,
+  .footer-contact-link,
+  .footer-link-list a,
+  .footer-link-list button {
+    transition: none;
+  }
+}

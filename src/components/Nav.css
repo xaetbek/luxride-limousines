@@ -1,0 +1,362 @@
+
+/* ====================================
+   LUXRIDE PREMIUM NAVBAR
+==================================== */
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  width: 100%;
+  background: rgba(16, 21, 30, 0.97);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  border-bottom: 1px solid rgba(214, 183, 131, 0.18);
+
+  font-family: system-ui, sans-serif;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.12);
+}
+
+.nav-container {
+  max-width: 1200px;
+  min-height: 82px;
+  margin: 0 auto;
+  padding: 0 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* ====================================
+   BRAND / LOGO
+==================================== */
+
+.nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav-logo {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #b99a69;
+  border-radius: 7px;
+
+  color: #d8bd8b;
+  background: rgba(214, 183, 131, 0.04);
+
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: 1px;
+
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.nav-brand:hover .nav-logo {
+  border-color: #e2c594;
+  background: rgba(214, 183, 131, 0.1);
+}
+
+.nav-brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.nav-title {
+  margin: 0;
+  color: #ffffff;
+
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -0.7px;
+}
+
+.nav-subtitle {
+  color: #c4a879;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  line-height: 1.4;
+}
+
+/* ====================================
+   NAVIGATION LINKS
+==================================== */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.nav-links .nav-section-link {
+  position: relative;
+
+  padding: 10px 0;
+  margin: 0;
+
+  border: none;
+  background: transparent;
+
+  color: #d1d5db;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+
+  cursor: pointer;
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+}
+
+/* Elegant gold underline */
+
+.nav-section-link::after {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 0;
+
+  width: 0;
+  height: 1px;
+
+  background: #d6b783;
+  transition: width 0.3s ease;
+}
+
+.nav-section-link:hover {
+  color: #e2c594;
+}
+
+.nav-section-link:hover::after {
+  width: 100%;
+}
+
+/* ====================================
+   BOOK NOW BUTTON
+==================================== */
+
+.nav-links .btn-book {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+
+  padding: 12px 21px;
+
+  background: #d6b783;
+  color: #151b24;
+
+  border: 1px solid #d6b783;
+  border-radius: 5px;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.nav-links .btn-book:hover {
+  background: #e6c997;
+  border-color: #e6c997;
+  color: #151b24;
+  transform: translateY(-2px);
+}
+
+.btn-book span {
+  font-size: 17px;
+  line-height: 1;
+}
+
+/* ====================================
+   MOBILE MENU BUTTON
+==================================== */
+
+.nav-menu-toggle {
+  display: none;
+
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+
+  background: transparent;
+  border: 1px solid rgba(214, 183, 131, 0.3);
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+.nav-menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  margin: 5px 0;
+
+  background: #d6b783;
+  border-radius: 2px;
+
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+/* Hamburger to X */
+
+.nav-menu-toggle.active span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-menu-toggle.active span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ====================================
+   SECTION SCROLL OFFSET
+==================================== */
+
+#services,
+#fleet,
+#about,
+#contact {
+  scroll-margin-top: 100px;
+}
+
+/* ====================================
+   TABLET
+==================================== */
+
+@media (max-width: 900px) {
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-title {
+    font-size: 21px;
+  }
+
+  .nav-links .nav-section-link {
+    font-size: 12px;
+  }
+}
+
+/* ====================================
+   MOBILE
+==================================== */
+
+@media (max-width: 767px) {
+  .nav-container {
+    min-height: 72px;
+    padding: 0 20px;
+  }
+
+  .nav-logo {
+    width: 43px;
+    height: 43px;
+    font-size: 13px;
+  }
+
+  .nav-title {
+    font-size: 21px;
+  }
+
+  .nav-subtitle {
+    font-size: 9px;
+    letter-spacing: 2.7px;
+  }
+
+  .nav-menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+
+    padding: 20px 24px 28px;
+
+    background: #10151e;
+    border-top: 1px solid #303743;
+    border-bottom: 1px solid #303743;
+
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .nav-links.nav-links-open {
+    display: flex;
+  }
+
+  .nav-links .nav-section-link {
+    width: 100%;
+    padding: 13px 5px;
+
+    text-align: left;
+    font-size: 14px;
+  }
+
+  .nav-section-link::after {
+    display: none;
+  }
+
+  .nav-links .btn-book {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 12px;
+    padding: 15px 20px;
+    font-size: 14px;
+  }
+}
+
+/* ====================================
+   ACCESSIBILITY
+==================================== */
+
+.nav a:focus-visible,
+.nav button:focus-visible {
+  outline: 2px solid #e2c594;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav *,
+  .nav *::after {
+    transition: none;
+  }
+}
