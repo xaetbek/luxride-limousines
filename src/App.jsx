@@ -19,7 +19,7 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
 // Pages
-import Reservation from "./pages/reservation";
+import Reservation from "./pages/Reservation";
 
 /* ====================================
    SMOOTH SCROLL NAVIGATION
